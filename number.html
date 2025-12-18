@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="number.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="display">
+            <p id="output">Num</p>
+        </div>        
+        <div class="igbo-numbers">
+            <nav>
+                <a href="number.html">iri abụọ</a>
+                <a href="twenty.html">ogu</a>    
+            </nav>
+            <h3>igbo numbers app, from <br> one to  billion</h3>
+            <input type="text" id="search" placeholder="search" onkeyup="functionList()" title="name">
+            <ul id="todo">
+                <!-- <li class="ber-1" id="number" onclick="numFunction('0')">Adigi</li> -->
+                <li class="ber" id="number" onclick="numFunction('0')">Adigi</li>
+                <li class="ber" id="number" onclick="numFunction('1')">otu</li>
+                <li class="ber" id="number" onclick="numFunction('2')">abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('3')">atọ</li>
+                <li class="ber" id="number" onclick="numFunction('4')">anọ</li>
+                <li class="ber" id="number" onclick="numFunction('5')">ise</li>
+                <li class="ber" id="number" onclick="numFunction('6')">isii</li>
+                <li class="ber" id="number" onclick="numFunction('7')">asaa</li>
+                <li class="ber" id="number" onclick="numFunction('8')">asato</li>
+                <li class="ber" id="number" onclick="numFunction('9')">itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('10')">iri</li>
+                <li class="ber" id="number" onclick="numFunction('11')">iri na otu</li>
+                <li class="ber" id="number" onclick="numFunction('12')">iri na abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('13')">iri na atọ</li>
+                <li class="ber" id="number" onclick="numFunction('14')">iri na anọ</li>
+                <li class="ber" id="number" onclick="numFunction('15')">iri na ise</li>
+                <li class="ber" id="number" onclick="numFunction('16')">iri na isii</li>
+                <li class="ber" id="number" onclick="numFunction('17')">iri na asaa</li>
+                <li class="ber" id="number" onclick="numFunction('18')">iri na asato</li>
+                <li class="ber" id="number" onclick="numFunction('19')">iri na itoolu</li>
+                <li  class="ber" id="number" onclick="numFunction('20')">iri abụọ <a href="twenty.html">Ogu</a></li>
+                <li class="ber" id="number" onclick="numFunction('21')">iri abụọ na otu</li>
+                <li class="ber" id="number" onclick="numFunction('22')">iri abụọ na abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('23')">iri abụọ na atọ</li>
+                <li class="ber" id="number" onclick="numFunction('24')">iri abụọ na anọ</li>
+                <li class="ber" id="number" onclick="numFunction('25')">iri abụọ na ise</li>
+                <li class="ber" id="number" onclick="numFunction('26')">iri abụọ na isii</li>
+                <li class="ber" id="number" onclick="numFunction('27')">iri abụọ na asaa</li>
+                <li class="ber" id="number" onclick="numFunction('28')">iri abụọ na asato</li>
+                <li class="ber" id="number" onclick="numFunction('29')">iri abụọ na itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('30')">iri atọ </li>
+                <li class="ber" id="number" onclick="numFunction('31')">iri atọ na otu </li>
+                <li class="ber" id="number" onclick="numFunction('32')">iri atọ na abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('33')">iri atọ na atọ</li>
+                <li class="ber" id="number" onclick="numFunction('34')">iri atọ na anọ</li>
+                <li class="ber" id="number" onclick="numFunction('35')">iri atọ na ise</li>
+                <li class="ber" id="number" onclick="numFunction('36')">iri atọ na isii</li>
+                <li class="ber" id="number" onclick="numFunction('37')">iri atọ na asaa</li>
+                <li class="ber" id="number" onclick="numFunction('38')">iri atọ na asato</li>
+                <li class="ber" id="number" onclick="numFunction('39')">iri atọ na itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('40')">iri anọ </li>
+                <li class="ber" id="number" onclick="numFunction('41')">iri anọ na otu</li>
+                <li class="ber" id="number" onclick="numFunction('42')">iri anọ na abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('43')">iri anọ na atọ</li>
+                <li class="ber" id="number" onclick="numFunction('44')">iri anọ na anọ</li>
+                <li class="ber" id="number" onclick="numFunction('45')">iri anọ na ise</li>
+                <li class="ber" id="number" onclick="numFunction('46')">iri anọ na isii</li>
+                <li class="ber" id="number" onclick="numFunction('47')">iri anọ na asaa</li>
+                <li class="ber" id="number" onclick="numFunction('48')">iri anọ na asato</li>
+                <li class="ber" id="number" onclick="numFunction('49')">iri anọ na itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('50')">iri ise</li>
+                <li class="ber" id="number" onclick="numFunction('51')">iri ise na otu</li>
+                <li class="ber" id="number" onclick="numFunction('52')">iri ise na abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('53')">iri ise na atọ</li>
+                <li class="ber" id="number" onclick="numFunction('54')">iri ise na anọ</li>
+                <li class="ber" id="number" onclick="numFunction('55')">iri ise na ise</li>
+                <li class="ber" id="number" onclick="numFunction('56')">iri ise na isii</li>
+                <li class="ber" id="number" onclick="numFunction('57')">iri ise na asaa</li>
+                <li class="ber" id="number" onclick="numFunction('58')">iri ise na asato</li>
+                <li class="ber" id="number" onclick="numFunction('59')">iri ise na itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('60')">iri isii</li>
+                <li class="ber" id="number" onclick="numFunction('61')">iri isii na otu</li>
+                <li class="ber" id="number" onclick="numFunction('62')">iri isii na abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('63')">iri isii na atọ</li>
+                <li class="ber" id="number" onclick="numFunction('64')">iri isii na anọ</li>
+                <li class="ber" id="number" onclick="numFunction('65')">iri isii na ise</li>
+                <li class="ber" id="number" onclick="numFunction('66')">iri isii na isii</li>
+                <li class="ber" id="number" onclick="numFunction('67')">iri isii na asaa</li>
+                <li class="ber" id="number" onclick="numFunction('68')">iri isii na asoto</li>
+                <li class="ber" id="number" onclick="numFunction('69')">iri isii na itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('70')">iri asaa</li>
+                <li class="ber" id="number" onclick="numFunction('71')">iri asaa na otu</li>
+                <li class="ber" id="number" onclick="numFunction('72')">iri asaa na abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('73')">iri asaa na atọ</li>
+                <li class="ber" id="number" onclick="numFunction('74')">iri asaa na anọ</li>
+                <li class="ber" id="number" onclick="numFunction('75')">iri asaa na ise</li>
+                <li class="ber" id="number" onclick="numFunction('76')">iri asaa na isii</li>
+                <li class="ber" id="number" onclick="numFunction('77')">iri asaa na asaa</li>
+                <li class="ber" id="number" onclick="numFunction('78')">iri asaa na asato</li>
+                <li class="ber" id="number" onclick="numFunction('79')">iri asaa na itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('80')">iri asato</li>
+                <li class="ber" id="number" onclick="numFunction('81')">iri asato na otu</li>
+                <li class="ber" id="number" onclick="numFunction('82')">iri asato na abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('83')">iri asato na atọ</li>
+                <li class="ber" id="number" onclick="numFunction('84')">iri asato na anọ</li>
+                <li class="ber" id="number" onclick="numFunction('85')">iri asato na ise</li>
+                <li class="ber" id="number" onclick="numFunction('86')">iri asato na isii</li>
+                <li class="ber" id="number" onclick="numFunction('87')">iri asato na asaa</li>
+                <li class="ber" id="number" onclick="numFunction('88')">iri asato na asato</li>
+                <li class="ber" id="number" onclick="numFunction('89')">iri asato na itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('90')">iri itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('91')">iri itoolu na otu</li>
+                <li class="ber" id="number" onclick="numFunction('92')">iri itoolu na abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('93')">iri itoolu na atọ</li>
+                <li class="ber" id="number" onclick="numFunction('94')">iri itoolu na anọ</li>
+                <li class="ber" id="number" onclick="numFunction('95')">iri itoolu na ise</li>
+                <li class="ber" id="number" onclick="numFunction('96')">iri itoolu na isii</li>
+                <li class="ber" id="number" onclick="numFunction('97')">iri itoolu na asaa</li>
+                <li class="ber" id="number" onclick="numFunction('98')">iri itoolu na asato</li>
+                <li class="ber" id="number" onclick="numFunction('99')">iri itoolu na itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('100')">nnari</li>
+                <li class="ber" id="number" onclick="numFunction('101')">nnari na otu</li>
+                <li class="ber" id="number" onclick="numFunction('102')">nnari na abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('103')">nnari na atọ</li>
+                <li class="ber" id="number" onclick="numFunction('104')">nnari na anọ</li>
+                <li class="ber" id="number" onclick="numFunction('105')">nnari na ise</li>
+                <li class="ber" id="number" onclick="numFunction('106')">nnari na isii</li>
+                <li class="ber" id="number" onclick="numFunction('107')">nnari na asaa</li>
+                <li class="ber" id="number" onclick="numFunction('108')">nnari na asato</li>
+                <li class="ber" id="number" onclick="numFunction('109')">nnari na itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('200')">nnari bụọ</li>
+                <li class="ber" id="number" onclick="numFunction('300')">nnari atọ</li>
+                <li class="ber" id="number" onclick="numFunction('400')">nnari anọ</li>
+                <li class="ber" id="number" onclick="numFunction('500')">nnari ise</li>
+                <li class="ber" id="number" onclick="numFunction('600')">nnari isii</li>
+                <li class="ber" id="number" onclick="numFunction('700')">nnari  asaa</li>
+                <li class="ber" id="number" onclick="numFunction('800')">nnari asato</li>
+                <li class="ber" id="number" onclick="numFunction('900')">nnari itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('1,000')">puku</li>
+                <li class="ber" id="number" onclick="numFunction('2,000')">puku abụọ </li>
+                <li class="ber" id="number" onclick="numFunction('3,000')">puku atọ</li>
+                <li class="ber" id="number" onclick="numFunction('4,000')">puku anọ </li>
+                <li class="ber" id="number" onclick="numFunction('5,000')">puku ise </li>
+                <li class="ber" id="number" onclick="numFunction('6,000')">puku isii </li>
+                <li class="ber" id="number" onclick="numFunction('7,000')">puku asaa </li>
+                <li class="ber" id="number" onclick="numFunction('8,000')">puku asato </li>
+                <li class="ber" id="number" onclick="numFunction('9,000')">puku itoolu </li>
+                <li class="ber" id="number" onclick="numFunction('10,000')">puku iri </li>
+                <li class="ber" id="number" onclick="numFunction('20,000')">puku iri abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('30,000')">puku iri atọ</li>
+                <li class="ber" id="number" onclick="numFunction('40,000')">puku iri anọ </li>                   </li>
+                <li class="ber" id="number" onclick="numFunction('50,000')">puku iri ise</li>
+                <li class="ber" id="number" onclick="numFunction('60,000')">puku iri isii</li>
+                <li class="ber" id="number" onclick="numFunction('70,000')">puku iri asaa</li>
+                <li class="ber" id="number" onclick="numFunction('80,000')">puku iri asato</li>
+                <li class="ber" id="number" onclick="numFunction('90,000')">puku iri itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('100,000')">puku nnari</li>
+                <li class="ber" id="number" onclick="numFunction('200,000')">puku nnari abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('300,000')">puku nnari atọ</li>
+                <li class="ber" id="number" onclick="numFunction('400,000')">puku nnari anọ</li>
+                <li class="ber" id="number" onclick="numFunction('500,000')">puku nnari ise</li>
+                <li class="ber" id="number" onclick="numFunction('600,000')">puku nnari isii</li>
+                <li class="ber" id="number" onclick="numFunction('700,000')">puku nnari asaa</li>
+                <li class="ber" id="number" onclick="numFunction('800,000')">puku nnari asato</li>
+                <li class="ber" id="number" onclick="numFunction('900,000')">puku nnari itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('1,000,000')">nde</li>
+                <li class="ber" id="number" onclick="numFunction('2,000,000')">nde abụọ</li>
+                <li class="ber" id="number" onclick="numFunction('3,000,000')">nde atọ</li>
+                <li class="ber" id="number" onclick="numFunction('4,000,000')">nde anọ</li>
+                <li class="ber" id="number" onclick="numFunction('5,000,000')">nde ise</li>
+                <li class="ber" id="number" onclick="numFunction('6,000,000')">nde isii</li>
+                <li class="ber" id="number" onclick="numFunction('7,000,000')">nde asaa</li>
+                <li class="ber" id="number" onclick="numFunction('8,000,000')">nde asato</li>
+                <li class="ber" id="number" onclick="numFunction('9,000,000')">nde itoolu</li>
+                <li class="ber" id="number" onclick="numFunction('1,000,000,000')">ijeri</li>
+            </ul>
+        </div>
+        <!-- <div class="output">
+            <p id="output">Num</p>
+        </div> -->
+    </div>
+        <script src="number.js"></script>
+</body>
+</html>

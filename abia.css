@@ -1,0 +1,663 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif
+}
+body{
+    width: 100%;
+}
+.dropdown-block{
+    display: none;
+}
+.nav{
+    width: 100%;
+    height: 60px;
+    position: fixed;
+    top: 0px;
+    left: 0%;
+    z-index: 99;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 4px;
+    background-color: aliceblue;
+    flex-wrap: wrap;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+.nav .logo-right  a{
+    text-decoration: none;
+    font-size: 18px;
+    margin-right: 10px;
+    padding: 2px 5px;
+    border-radius: 5px;
+    color: brown;
+    transition: 1s all ease;
+}
+.logo-right{
+    margin: 0px 10px;
+}
+.nav h5{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+    font-size: 16px;
+    margin: 0px 10px;
+    color: white;
+    background-color: gray;
+    border-radius: 5px;
+    text-transform: capitalize;
+    padding: 2px;
+}
+.nav a:hover{
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+    background-color: #333;
+    color: white;
+    border-radius: 2px;
+}
+.container{
+    width: 100%;
+    background-color: aliceblue;
+    overflow: auto;
+    cursor: pointer;
+    flex-wrap: wrap;
+
+}
+.image-background{
+    width: 100%;
+    height: 100vh;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(images/foto105.jpg);
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+.typewriter{
+    /* position: absolute;
+    top: 50%;
+    left: 40%; */
+    font-size: 50px;
+    color: black;
+    text-transform: capitalize;
+    font-weight: 700;
+    cursor: pointer;
+}
+/* the first video of alex otti the good man */
+.video{
+    width: 100%;
+    /* height: 80vh; */
+    margin: 20px 0;
+}
+.video-play{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: whitesmoke;
+}
+.video h2{
+   text-align: center;
+   font-size: 45px;
+   font-weight: 600;
+   text-transform: capitalize;
+   margin-bottom: 30px;
+   color: gray;
+}
+
+.video h3 a{
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 18px;
+   font-weight: 600;
+   text-transform: capitalize;
+   margin-top: 10px;
+   color: brown;
+   box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+   background-color: cadetblue;
+   padding:  10px;
+}
+.news h1{
+   text-align: center;
+   font-size: 45px;
+   font-weight: 600;
+   text-transform: capitalize;
+   margin: 30px 0;
+   color: blue;
+    /* margin-bottom: 20px; */
+}
+.news .omma{
+    color: brown;
+    font-size: 35px;
+}
+.news{
+    width: 100%;
+    margin: 20px 0;
+}
+.picture{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    cursor: pointer;
+    margin: 50px 0px;
+}
+.picture-1 img{
+    width: 350px;
+    height: 250px;
+    border-radius: 10px;
+    transition: transform  0.4s ease;
+}
+.picture-1:hover img{
+    transform: scale(1.1);
+}
+.picture-2 img{
+    width: 350px;
+    height: 250px;
+    margin: 0px 35px;
+    border-radius: 10px;
+    opacity: 0.9;
+    transition: transform all 0.4s ease;
+}
+.picture-2:hover img{
+    opacity: 1;
+    transform: scale(1.05);
+}
+.picture-3 img{
+    width: 350px;
+    height: 250px;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+.picture-3:hover img{
+    transform: scale(1.1);
+}
+.picture-1 h6, .picture-2 h6, .picture-3 h6{
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+    color: gray;
+    text-transform: capitalize;
+}
+hr{
+    margin-top: 25px;
+}
+.last-foote{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    font-size: 25px;
+}
+.last_button a{
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    margin: 0px 2rem;
+    color: brown;
+    background-color: white;
+    padding: 2px 8px;
+    border-radius: 50%
+}
+/* age calculator app page*/
+
+.age{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: cadetblue;
+}
+.age-calculator h3{
+    font-size: 45px;
+    text-transform: capitalize;
+    font-weight: 600;
+    text-align: center;
+}
+.add-span{
+    font-size: 15px;
+    color: cadetblue;
+    margin: 0px 25px;
+}
+.age-calculator{
+    width: 100%;
+    flex-wrap: wrap;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 50px 0px;
+}
+
+
+.calculator{
+    width: 100%;
+   text-align: center;
+    width: 450px;
+    height: 400px;
+    padding: 20px 20px;
+    background-color: gray;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.calculator h2{
+    color: white;
+    font-size: 30px;
+    text-align: center
+}
+
+input{
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin: 20px 0px;
+    font-size: 20px;
+    text-transform:uppercase;
+    text-align: center;
+    color: black;
+}
+
+button{
+    border: 0;
+    outline: 0;
+    padding: 10px 20px;
+    margin: 10px 0px;
+    background-color: yellow;
+    color: black;
+    border-radius: 4px;
+    font-size: 20px;
+}
+
+ p{
+    margin-top: 15px;
+    width: 100%;
+    background-color: white;
+    color: black;
+    font-size: 18px;
+    padding: 10px 0px;
+    text-transform: capitalize;
+    border-radius: 5px;
+}
+.calculator h5{
+    color: yellow;
+    text-transform: capitalize;
+    font-size: 20px;
+    text-align: center;
+    margin: 10px 0px;
+}
+
+@media(max-width: 600px){
+    .container{
+    width: 100%;
+    height: 100vh;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    .calculator{
+   text-align: center;
+    width: 300px;
+    height: 350px;
+    padding: 10px 10px;
+    background-color: navy;
+    border-radius: 12px;
+}
+
+.calculator h2{
+    color: white;
+    font-size: 25px;
+    text-align: center
+}
+
+input{
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 10px 0px;
+    font-size: 18px;
+    text-transform:uppercase;
+    text-align: center;
+    color: black;
+}
+
+button{
+    border: 0;
+    outline: 0;
+    padding: 10px 20px;
+    margin: 10px 0px;
+    background-color: yellow;
+    color: black;
+    border-radius: 4px;
+    font-size: 20px;
+}
+
+ p{
+    margin-top: 15px;
+    width: 100%;
+    background-color: white;
+    color: black;
+    font-size: 18px;
+    padding: 10px 0px;
+    text-transform: capitalize;
+    border-radius: 5px;
+}
+.calculator h5{
+    color: yellow;
+    text-transform: capitalize;
+    font-size: 18px;
+    text-align: center;
+    margin: 8px 0px;
+}
+
+}
+/* the world news */
+.news-info{
+    width: 100%;
+    /* height: auto; */
+    background-color: cadetblue;
+    margin: 50px 0;
+}
+.news-info h1{
+    color: yellow;
+    text-transform: capitalize;
+    font-size: 35px;
+    text-align: center;
+    margin: 40px 0px;
+}
+
+.world-news{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+.world-news .abia-news{
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+}
+.world-news .bbc-news{
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1); 
+}
+.world-news .sport-news{
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+.world-news .cnn-news{
+    background-color: white;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+.world-news .sport-news li, a{
+   list-style: none;
+   text-decoration: none;
+   font-size: 16px;
+   margin: 5px 0;
+   color: brown;
+   text-transform: capitalize;
+   text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+   transition: all 0.2s ease;
+}
+.world-news .sport-news li, a:hover{
+   text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+   color: gray;
+}
+/* the second video of a good man */
+.second-video-play{
+    width: 100%;
+    /* height: 70vh; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: whitesmoke;
+}
+.second-video{
+    width: 100%;
+    flex-wrap: wrap;
+    margin: 50px 0;
+}
+.second-video h1{
+   text-align: center;
+   font-size: 45px;
+   font-weight: 600;
+   text-transform: capitalize;
+   margin-bottom: 10px;
+   color: cadetblue;
+}
+.second-video h4{
+   text-align: center;
+   font-size: 25px;
+   font-weight: 500;
+   text-transform: capitalize;
+   margin-bottom: 50px;
+   color: brown;
+}
+.second-video h6{
+   text-align: center;
+   font-size: 18px;
+   font-weight: 600;
+   text-transform: capitalize;
+   margin-top: 15px;
+   color: gray;
+}
+.dropdown a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+}
+.dropdown{
+    position: fixed;
+    top: 11%;
+    right: 5px;
+    width: 200px;
+    height: auto;
+    background-color: white;
+    border-radius: 8px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    display: flex;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+    z-index: 90;    
+}
+.dropdown-play{
+    display: block;
+}
+@media(max-width: 400px){
+    .container{
+        width: 100%;
+        max-width: 400px;
+    }
+    body{
+        width: 100%;
+    }
+}
+@media(max-width: 480px){
+    .image-background{
+    width: 100%;
+    max-width: 400px;
+    height: 100%;
+    background-image: url(images/foto105.jpg);
+}
+.typewriter{
+    font-size: 40px;
+}
+.nav{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+}
+.logo-right{
+    margin: 0px 2px;
+    font-size: 20px;
+    display: flex;
+}
+
+.logo-right h4{
+    font-size: 30px;
+    margin-right: 10px;
+}
+.video-play{
+    width: 100%;
+    flex-direction: column;
+}
+iframe{
+    width: 300px;
+    height: 250px;
+    margin: 10px 0px;
+}
+.video h2{
+   text-align: center;
+   font-size: 30px;
+}
+.video h3 a{
+    text-align: center;
+   font-size: 18px;
+   text-transform: capitalize;
+   margin-top: 20px;
+   color: brown;
+   background-color: cadetblue;
+   padding: 5px 0;
+}
+.news{
+    width: 100%;
+}
+.news h1{
+   text-align: center;
+   font-size: 20px;
+   text-transform: capitalize;
+   color: blue;
+   margin: 10px 2px;
+}
+.news .omma{
+    color: brown;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.picture{
+    flex-direction: column;
+    gap: 2rem;
+}
+.picture-1 img, .picture-2 img, .picture-3 img{
+    width: 300px;
+    height: 240px;
+    border-radius: 10px;
+    margin-top: 30px;
+    transition: transform  0.4s ease;
+}
+.age-calculator{
+    width: 100%;
+    background-color: white;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    margin: 20px 2px;
+}
+.age-calculator h3{
+    font-size: 20px;
+    text-transform: capitalize;
+    text-align: center;
+    background-color: black;
+    margin-bottom: 20px;
+    color: white; padding: 3px;
+}
+.add-span{
+    font-size: 16px;
+    color: wheat;
+    margin: 0px 1.5rem;
+}
+.world-news{
+    width: 100%;
+    max-width: 400px;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+}
+.world-news .abia-news, .bbc-news, .cnn-news, .sport-news{
+    width: 250px;
+    height: 200px;
+    margin: 20px 0px;
+}
+.second-video-play{
+    width: 100%;
+    flex-wrap: wrap;
+
+}
+.second-video h1{
+   text-align: center;
+   font-size: 20px; margin: 10px 0;
+   text-transform: capitalize;
+}
+.second-video h4{
+   text-align: center;
+   font-size: 25px; margin: 15px 0;
+   text-transform: capitalize;
+   color: brown;
+}
+.second-video h6{
+   margin: 10px 0;
+   color: blue;
+}
+.last_button a{
+    margin: 10px 15px;
+    color: white;
+    text-align: center;
+}
+.logo-right{
+    display: none;
+}
+.dropdown-block{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.3rem;
+    margin-right: 5px;
+}
+.dropdown-block i{
+    font-size: 25px;
+    background-color: white;
+    color: black;
+    padding: 2px 5px;
+    border-radius: 50%;   
+}
+/* .last-foote .last_button a{
+    font-size: 16px;
+    color: white;  
+} */
+}

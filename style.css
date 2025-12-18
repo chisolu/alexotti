@@ -1,0 +1,279 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif
+}
+body{
+    width: 100%;
+    height: 100vh;
+    font-family: 'Times New Roman', Times, serif;
+    overflow-x: hidden;
+    background-color: whitesmoke;
+}
+.container{
+    width: 100%;
+    font-size: 22px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+.head{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: center;
+    padding: 5px;
+}
+
+.head img{
+    width: 150px;
+    height: 100px;
+    margin: 10px 5px;
+    border-radius: 5px;
+} 
+
+.footer-bottom img{
+    width: 150px;
+    height: 100px;
+    margin: 5px 5px;
+    border-radius: 5px;
+}
+
+header{
+    background-color: aliceblue;
+    width: 100%;
+    height: 20vh;
+    /* box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2); */
+}
+.right{
+    width: 20%;
+    background-color: aliceblue;
+    width: 220px;
+    height: 220px;
+    margin-left: 20px;
+    border-radius: 8px;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+.right img{
+    width: 200px;
+    height: 210px;
+    margin: 10px 0px;
+}
+.left{
+    width: 20%;
+    background-color: aliceblue;
+    width: 220px;
+    height: 200px;
+    margin-right: 15px;
+    border-radius: 8px;
+    overflow-y: auto;
+    overflow-x:hidden;
+}
+ .left img{
+    width: 200px;
+    height: 210px;
+    margin: 10px 0px;
+}
+ .center{
+    background-color: gray;
+    width: 55%;
+    height: 50vh; 
+    border-radius: 12px;
+    cursor: pointer;
+}
+.main{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 4px;
+}
+.nav a{
+    text-decoration: none;
+    font-size: 18px;
+    margin-right: 3px;
+    color: brown;
+    padding: 2px;
+    transition: 1s all ease;
+}
+.nav a:hover{
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+    background-color: #333;
+    color: white;
+    border-radius: 2px;
+}
+.center-info{
+    width: 100%;
+    height: 40vh; 
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+}
+.center-info li, a{
+    list-style: none;
+    text-decoration: none;
+    margin: 15px 8px;
+    font-size: 18px;
+    text-transform: capitalize;
+}
+.center-info a{
+    color: brown;
+    transition: 1s ease;
+}
+.center-info a:hover{
+    background-color: gray;
+    padding: 1px;
+    color: white;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+    border-radius: 2px;
+
+}
+
+.center-info .igbo-abidi{
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    padding: 30px 10px;
+    border-radius: 5px;
+    margin-left: 15px;
+}
+.center-info .igbo-ancient-abidi{
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    padding: 30px 10px;
+    border-radius: 5px;
+}
+.center-info .igbo-number{
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    padding: 30px 10px;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+.last-text{
+    display: none;
+}
+footer{
+    background-color: aliceblue;
+    width: 100%;
+    height: 30%;
+    margin-top: 20px;
+} 
+/* All The Animation Of These Images */
+.head{
+    width: 100%;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: scrollleft 30s linear infinite; 
+} 
+@keyframes scrollleft{
+    0% {transform: translatex(0);}
+    70% {transform: translatex(-80%);}
+}
+.footer-bottom{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: scrollright 38s linear infinite;
+    /* box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2); */
+} 
+@keyframes scrollright{
+    0% {transform: translatex(-100%);}
+    100% {transform: translatex(100%);}
+}
+
+@media(max-width: 480px){
+ header{
+    background-color: aliceblue;
+    width: 100%;
+    height: 15vh;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+}
+.right img{
+    width: 150px;
+    height: 180px;
+    margin: 10px 10px;
+}
+.left img{
+    width: 150px;
+    height: 180px;
+    margin: 10px 10px;
+}
+.nav{
+    margin: 20px 0;
+    background-color: black;
+    padding: 5px;
+}
+.logo-right a{
+    color: white;
+    text-transform: capitalize;
+} 
+.nav h5{
+     color: white;
+    text-transform: capitalize;
+}
+
+.center{
+   display: none;
+}
+.last-text{
+    width: 100%;
+    height: 50vh;
+    display: block;
+}
+.center-info{
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 1rem;
+    background-color: skyblue;
+}
+.igbo-abidi {
+    margin: 15px 5px;
+    flex: 1;
+    text-transform: capitalize;
+    font-size: 1.2rem;
+}
+.igbo-ancient-abidi{
+    margin: 15px 15px;
+    flex: 1;
+    text-transform: capitalize;
+    font-size: 1.2rem;
+}
+.igbo-number{
+    margin: 15px 15px;
+    flex: 1;
+    text-transform: capitalize;
+    font-size: 1.2rem;
+} 
+.last-foote{
+    width: 100%;
+    height: 10vh;
+    background-color: black;
+    font-size: 25px;
+}
+.last_button{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+/* .last_button a{
+    color: white;
+    font-size: 18px;
+} */
+
+}
+
